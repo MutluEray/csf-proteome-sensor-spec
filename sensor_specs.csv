@@ -1,0 +1,16 @@
+kind,gene,quantity,value,unit,source,note
+anchor,MAPT,typical CSF concentration,data,pg/mL,Dataset EV2 (ELISA t-tau per sample; ng/L = pg/mL),03 uses the median ELISA t-tau of the training cohorts in each fold
+anchor,PARK7,typical CSF concentration,30,ng/mL,"Hong et al. 2010 Brain, PMC2842513 Table 1",mid-range of group means 27.6-43.1 ng/mL (Luminex); not read in full
+reference,ALL,reference LoD (lateral-flow class),0.5,ng/mL,"AMH fluorescent LFA LoD 0.41 ng/mL (PMC10172895); PSA LFA ruler LoD 0.54 ng/mL (Li et al. 2019 Analyst)",applied to anchored proteins only
+reference,ALL,reference LoD (no anchor),0.10,fraction of cohort median,my pick,applied to proteins without an absolute anchor
+reference,ALL,reference CV (clinically accepted ceiling),0.20,fraction,Bader et al. 2020 (CV < 20% called clinically accepted),viability rule
+reference,ALL,reference CV (good POC),0.10,fraction,my pick,second reference point
+literature,MAPT,LoD (Luminex tetraplex),4.05,pg/mL,PMC4846093,not read in full
+literature,PARK7,LoD (Luminex tetraplex),5.63,pg/mL,PMC4846093,not read in full
+literature,MAPT,CSF t-tau controls (ELISA),185,pg/mL,"Blennow 1995 via IJMS 2022 Table 1, PMC9266883",mean; SD 50; not read in full
+literature,MAPT,CSF t-tau AD (ELISA),524,pg/mL,"Blennow 1995 via IJMS 2022 Table 1, PMC9266883",mean; SD 280; not read in full
+literature,p-tau217,within-run CV (lab digital immunoassay),0.033-0.063,fraction,PMC12724814,not read in full
+literature,NRGN,inter-assay CV (CSF ELISA),0.142,fraction,PMC4690296,not read in full
+literature,AMH,CV on kit controls (quantitative fluorescent LFA),0.022-0.036,fraction,PMC10172895,not read in full
+literature,p-tau217,RSD in buffer (CNT-FET),0.048,fraction,doi 10.3390/bios15120784,n = 9 in PBS; not read in full
+literature,plasma AD markers,test-retest variability,0.041-0.25,fraction,PMC9747985,not read in full
